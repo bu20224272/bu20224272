@@ -45,7 +45,6 @@
 
 - GitHub: [@bu20224272](https://github.com/bu20224272)
 - Email: wjsxo0628@naver.com
-- 포트폴리오 PDF: 정리 후 이곳에 링크를 추가합니다.
+- 포트폴리오 PDF: [Taeyun_Jeon_Portfolio.pdf](./Taeyun_Jeon_Portfolio.pdf) (공개용 · 전화번호 제외)
 
-<!-- 블로그·노션·포트폴리오 PDF 링크가 생기면 위 "연락" 절에 추가 -->
 <!-- 저장소는 팀 프로젝트라 비공개입니다. 코드 열람이 필요하면 메일로 알려 주세요. -->
